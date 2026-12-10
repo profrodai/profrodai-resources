@@ -49,3 +49,7 @@ sow: public. The operator accepted the [November 8 provenance review](maintenanc
 ## November 17, 2026: one-day remaining deadline for locked-dependency maintenance
 
 The [documented temporary deadline](maintenance-evidence/2026-11-17-deadline.md) preserves the last complete review date, November 8. For this interval only, the cadence is ten days and the next deadline is November 18. The known Tornado 6.6 advisory and incomplete review remain explicit. No lockfile, dependency declaration, validator, other maintenance area, live-service acceptance, or security result changes. The operator accepts this scheduling decision by merging the reviewed pull request.
+
+## 2026-12-10: locked-dependencies (owner: maintainer), date not renewed
+
+All four lockfiles were reviewed. The order-api and sovereign-agent-book locks are clean. The lab 10 and lab 11 locks move to `rasa-pro` 3.22.3 (lab 11 also to `mcp` 1.30.0 and `pydantic` 2.14.4), with the matching configuration change. One advisory stays open in each lab lock: setuptools 83.0.0, held back by `rasa-pro`. [Findings, checks and limits](maintenance-evidence/2026-12-10.md). The review date is not renewed.
